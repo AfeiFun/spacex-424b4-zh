@@ -4,9 +4,9 @@
 
 ## 在线阅读
 
-启用 GitHub Pages 后访问仓库 Pages 地址（见仓库 Settings → Pages，或 README 更新后的链接）。
+**https://afeifun.github.io/spacex-424b4-zh/**
 
-也可直接打开本仓库中的 [`index.html`](./index.html)。
+仓库：https://github.com/AfeiFun/spacex-424b4-zh
 
 ## 说明
 
